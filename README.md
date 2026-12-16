@@ -1,37 +1,20 @@
-# Skyler Site
+# Sky Smith
 
-Personal website built with Next.js.
-
-The homepage is now a standard landing page instead of a fullscreen game embed. The visual direction is calm, typography-first, and lightly segmented, with muted neutrals and semantic accent color. Existing legal routes remain available at `/legal/privacy` and `/legal/eula`.
-
-## Workspace Metadata
-
-- Name: Skyler Site
-- Domain: personal
-- Status: active
-- Purpose: Personal website and public landing page for projects, writing, and legal pages
-- Path: personal/projects/skyler-site
-- Related:
-  - personal/projects
-  - lab/games/pixel-lobby
-- Upstream:
-  - personal/projects
-- Tags:
-  - website
-  - personal-brand
-  - nextjs
-  - frontend
+The Next.js source for [skylersmith.org](https://www.skylersmith.org/). The homepage brings together Story Dock, Clementine Kids and Bridger Gear. [For podcast hosts](https://www.skylersmith.org/podcast) includes episode ideas, an introduction, a headshot and a printable guest sheet.
 
 ## Local development
 
-```bash
-cd ~/Documents/codex/personal/projects/skyler-site
-npm install
+```sh
+npm ci
 npm run dev
 ```
 
-## Notes
+Run `npm run build` to check the production build.
 
-- Main entry point: `pages/index.js`
-- Global styling: `styles/globals.css`
-- Legal pages: `pages/legal/privacy.js` and `pages/legal/eula.js`
+## Pages and assets
+
+- [Homepage](pages/index.js) and [guest sheet](pages/podcast.js)
+- [Shared metadata](components/SiteFrame.js) and [page styling](styles/Home.module.css)
+- [Privacy](pages/legal/privacy.js) and [EULA](pages/legal/eula.js)
+
+The portrait is from [Sky’s Dwell Realty profile](https://skyler.dwellrg.com/). Product photography comes from [Story Dock](https://getstorydock.com/), [Clementine Kids](https://clementinekids.com/products/fresh-clementine-quilt) and [Bridger Gear](https://bridgergear.com/products/empyrean-black).
