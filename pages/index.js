@@ -19,7 +19,7 @@ const projects = [
   },
   {
     name: 'Bridger Gear',
-    description: 'Our camping hammock packs into its own crossbody bag.',
+    description: 'The Hammy Pack is the easiest hammock to carry. It’s the world’s first hammock fanny pack.',
     url: 'https://bridgergear.com/',
     image: '/bridger-gear.jpg',
     alt: 'A camper relaxing in a Bridger Gear hammock in the woods',
