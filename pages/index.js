@@ -5,18 +5,21 @@ import styles from '../styles/Home.module.css'
 const projects = [
   {
     name: 'Story Dock',
+    description: 'Tap Grandma’s photo and hear her tell the story behind it.',
     url: 'https://getstorydock.com/',
     image: '/story-dock.webp',
     alt: 'A Story Dock speaker beside a printed photograph of a desert arch',
   },
   {
     name: 'Clementine Kids',
+    description: 'We’ve been making cotton baby bedding for 10 years and counting.',
     url: 'https://clementinekids.com/',
     image: '/clementine-kids.jpg',
     alt: 'A reversible quilt printed with clementines, draped over a crib',
   },
   {
     name: 'Bridger Gear',
+    description: 'Our camping hammock packs into its own crossbody bag.',
     url: 'https://bridgergear.com/',
     image: '/bridger-gear.jpg',
     alt: 'A camper relaxing in a Bridger Gear hammock in the woods',
@@ -34,15 +37,17 @@ export default function Home() {
         <h1>Sky Smith</h1>
         <p className={styles.intro}>
           I’m a founder and product developer in northern Utah.
-          Story Dock lets you tap a photo and hear the person in it.
         </p>
 
         <ul className={styles.work} aria-label="Products and brands">
-          {projects.map(({ name, url, image, alt }) => (
+          {projects.map(({ name, description, url, image, alt }, index) => (
             <li key={name}>
-              <a href={url}>
+              <a href={url} aria-label={name} aria-describedby={`project-${index}`}>
                 <img src={image} alt={alt} width="400" height="300" />
-                <span>{name}</span>
+                <div>
+                  <span>{name}</span>
+                  <p id={`project-${index}`}>{description}</p>
+                </div>
               </a>
             </li>
           ))}
